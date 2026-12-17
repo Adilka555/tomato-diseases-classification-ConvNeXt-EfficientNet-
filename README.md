@@ -4,6 +4,11 @@ Micheal already trained three convolutional networks on this set and wrote them 
 
 This repository starts from the same leaves and tries later architectures instead: **ConvNeXt**, **EfficientNet**, and **EfficientNetV2**.
 
+## Result
+
+EfficientNet-B0, with the convolutional body frozen and only the new 11-way layer trained, reaches 89.0% on the test set: 979 of 1100 images. The checkpoint is epoch 9, chosen by validation accuracy (90.0%). Rows below 80% are the two classes the model still confuses most often.
+
+![EfficientNet-B0 test accuracy by class](figures/efficientnet_b0_test.png)
 
 ## Dataset
 
