@@ -1,5 +1,7 @@
 Leaf images go in, one of 11 labels comes out: ten diseases and a healthy leaf. The pictures are the [tomato dataset](https://www.kaggle.com/datasets/oyebamijimicheal/tomato-dataset) published by Oyebamiji Micheal.
 
+![One training image from each class](figures/dataset_examples.png)
+
 Micheal already trained three convolutional networks on this set and wrote them up in [Tomato Disease Detection using Convolutional Neural Networks and Explainable AI](https://github.com/Oyebamiji-Micheal/Tomato-Disease-Detection-using-Convolutional-Neural-Networks-and-Explainable-AI): **VGG16**, **AlexNet**, and **ResNet-50**. On his test bar chart VGG16 was the strongest of the three, at about 88% accuracy, and he explained those predictions with LIME.
 
 This repository starts from the same leaves and tries later architectures instead: **ConvNeXt**, **EfficientNet**, and **EfficientNetV2**.
